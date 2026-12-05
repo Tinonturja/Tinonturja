@@ -148,4 +148,6 @@ Kinetic model discrimination on sparse adsorption data, with a preregistered sim
 
 ---
 
-<sub>Open to PhD supervision conversations and research collaborations. Email is the fastest way to reach me.</sub>
+<sub>Open to PhD supervision conversations and research collaborations. Email is the fastest way to reach me.<br>
+Code in my repositories is MIT-licensed and documentation, figures and results are CC BY 4.0: both require credit to
+me when the work is reused. Please cite the paper or Zenodo DOI given in each repository.</sub>
